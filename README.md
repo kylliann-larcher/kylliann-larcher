@@ -50,17 +50,6 @@ Un atelier logiciel autonome : on lui donne une spécification en langage nature
 
 `Python` `FastAPI` `asyncio` `Redis` `LiteLLM` `RAG`
 
-## En ce moment
-
-Je publie sur LinkedIn une série sur les goulots d'étranglement de l'IA, ce qui bloque un projet entre le prototype et la production. Chaque épisode s'accompagne de code publié ici.
-
-| Épisode | Statut |
-|---|---|
-| Évaluation · [ai-eval-lab](https://github.com/kylliann-larcher/ai-eval-lab) | Publié |
-| Données | À venir |
-| Coût et latence | À venir |
-| Intégration | À venir |
-
 ## Labo
 
 Projets réalisés à La Plateforme_, seul ou en équipe, du plus récent au plus ancien.
