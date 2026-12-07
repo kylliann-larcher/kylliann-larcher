@@ -46,7 +46,6 @@ Projets réalisés à La Plateforme_, seul ou en équipe, du plus récent au plu
 
 | Projet | Ce qu'il fait | Stack |
 |---|---|---|
-| [ai-eval-lab](https://github.com/kylliann-larcher/ai-eval-lab) | Évaluer un modèle d'IA : le piège de l'accuracy sur des anomalies rares, puis l'évaluation d'un RAG (recall@k, régressions, juge calibré) | Python, scikit-learn, pytest |
 | [Apartment Hunter](https://github.com/axel-achart/apartment-hunter) | Estime le prix d'une maison à Seattle sur 21 613 ventes ; gradient boosting à ~13 % d'erreur, application Flask | Python, scikit-learn, Flask |
 | [Une vie de fourmi](https://github.com/axel-achart/uneviedefourmi) | Algorithmes de graphes pour organiser les déplacements de fourmis | Graphes |
 | [Le marchand ambulant](https://github.com/axel-achart/travelling-merchant) | Voyageur de commerce sur 20 villes : Christofides contre algorithme génétique | Python, optimisation |
