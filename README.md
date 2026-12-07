@@ -8,17 +8,7 @@
 
 ## Projets à la une
 
-Quatre projets qui couvrent ce que je sais faire : évaluer de l'IA, l'orchestrer, la mettre dans un produit, et livrer une application complète.
-
-### [ai-eval-lab](https://github.com/kylliann-larcher/ai-eval-lab) · IA, évaluation · open source
-
-Évaluer un modèle d'IA, c'est souvent là que tout coince. Deux pièges démontrés avec du code qui tourne en quelques secondes, sans GPU ni clé API.
-
-- Le piège de l'accuracy sur des anomalies rares (1 %) : trois modèles à 98–99,6 % d'accuracy, mais un rappel qui va de 0 % à 83 %.
-- L'évaluation d'un RAG : recall@k, MRR, régressions question par question entre deux versions.
-- Un juge automatique calibré sur des annotations manuelles (kappa de Cohen 0,83), avec juge LLM optionnel.
-
-`Python` `scikit-learn` `pytest` `GitHub Actions` `RAG`
+Trois projets qui couvrent ce que je sais faire : automatiser avec l'IA, l'orchestrer, et livrer une application complète.
 
 ### [Production vidéo automatisée](https://github.com/kylliann-larcher/archives-sombres) · IA, automatisation · open source
 
@@ -56,6 +46,7 @@ Projets réalisés à La Plateforme_, seul ou en équipe, du plus récent au plu
 
 | Projet | Ce qu'il fait | Stack |
 |---|---|---|
+| [ai-eval-lab](https://github.com/kylliann-larcher/ai-eval-lab) | Évaluer un modèle d'IA : le piège de l'accuracy sur des anomalies rares, puis l'évaluation d'un RAG (recall@k, régressions, juge calibré) | Python, scikit-learn, pytest |
 | [Apartment Hunter](https://github.com/axel-achart/apartment-hunter) | Estime le prix d'une maison à Seattle sur 21 613 ventes ; gradient boosting à ~13 % d'erreur, application Flask | Python, scikit-learn, Flask |
 | [Une vie de fourmi](https://github.com/axel-achart/uneviedefourmi) | Algorithmes de graphes pour organiser les déplacements de fourmis | Graphes |
 | [Le marchand ambulant](https://github.com/axel-achart/travelling-merchant) | Voyageur de commerce sur 20 villes : Christofides contre algorithme génétique | Python, optimisation |
