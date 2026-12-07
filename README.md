@@ -8,7 +8,17 @@
 
 ## Projets à la une
 
-Trois projets qui couvrent ce que je sais faire : automatiser avec l'IA, l'orchestrer, et livrer une application complète.
+Quatre projets qui couvrent ce que je sais faire : faire travailler des IA ensemble, automatiser, orchestrer, et livrer une application complète.
+
+### Brain, un second cerveau pour deux IA · IA, multi-agents · code privé
+
+Une mémoire commune où deux agents IA, Claude Code et Codex, travaillent ensemble sur tous mes projets, avec une carte en direct pour voir tout ce qu'ils font.
+
+- Deux IA, deux rôles : Claude planifie, tranche et relit ; Codex prend en charge le gros volume de code. Un plan de tâche partagé, un journal unique et des passations quand un travail s'interrompt.
+- Mémoire et compétences partagées en Markdown : une fiche par projet, des procédures réutilisables (skills) et des outils externes branchés par ligne de commande.
+- Tout est visible : une carte en direct, alimentée par des hooks, montre en temps réel les fichiers lus et écrits, les skills et les tâches de chaque agent, avec chronologie, bilan par demande et alertes de conflit ou d'action sensible.
+
+`Node.js` `D3.js` `Python` `PowerShell` `Claude Code` `Codex`
 
 ### [Production vidéo automatisée](https://github.com/kylliann-larcher/archives-sombres) · IA, automatisation · open source
 
@@ -40,35 +50,35 @@ Un atelier logiciel autonome : on lui donne une spécification en langage nature
 
 `Python` `FastAPI` `asyncio` `Redis` `LiteLLM` `RAG`
 
-## Labo
+## Labo : projets d'école
 
-Projets réalisés à La Plateforme_, seul ou en équipe, du plus récent au plus ancien.
+Projets réalisés à La Plateforme_, seul ou en équipe, du plus récent au plus ancien. La plupart des projets d'équipe sont hébergés sur le compte d'un coéquipier.
 
-| Projet | Ce qu'il fait | Stack |
-|---|---|---|
-| [Apartment Hunter](https://github.com/axel-achart/apartment-hunter) | Estime le prix d'une maison à Seattle sur 21 613 ventes ; gradient boosting à ~13 % d'erreur, application Flask | Python, scikit-learn, Flask |
-| [Une vie de fourmi](https://github.com/axel-achart/uneviedefourmi) | Algorithmes de graphes pour organiser les déplacements de fourmis | Graphes |
-| [Le marchand ambulant](https://github.com/axel-achart/travelling-merchant) | Voyageur de commerce sur 20 villes : Christofides contre algorithme génétique | Python, optimisation |
-| [Eye of Emergency](https://github.com/axel-achart/eye-of-emergency) | NLP : distingue les tweets de vraie catastrophe des emplois figurés, 82 % bien classés | Python, NLP |
-| [Customer Personality Analysis](https://github.com/axel-achart/customer-personality-analysis) | Segmentation de 2 208 clients en 4 profils, K-Means codé à la main | Python, scikit-learn |
-| [Risque cardio-vasculaire](https://github.com/axel-achart/cardio-vasc-risks) | Régression logistique sur 70 000 patients, codée à la main puis avec scikit-learn | Python, NumPy |
-| [New Car](https://github.com/axel-achart/new-car) | Modèle prédictif du prix d'une future voiture fictive | Machine learning |
-| [Dazzle Dash](https://github.com/axel-achart/dazzle-dash) | Data storytelling dans un tableau de bord interactif | Python, Dash, Plotly |
-| [Le miel et les abeilles](https://github.com/kylliann-larcher/miel-abeilles) | Algorithme génétique : une colonie d'abeilles optimise son trajet entre des fleurs | Python |
-| [Amazing Mazes](https://github.com/kylliann-larcher/amazing-mazes) | Génère (DFS, Kruskal) et résout (DFS, A*) des labyrinthes, benchmark des algorithmes | Python, pytest |
-| [Zeno Paradoxes](https://github.com/axel-achart/zeno-paradoxes) | Simulation des paradoxes de Zénon : séries convergentes et limites | Python |
-| [Bank Marketing](https://github.com/axel-achart/bank-marketing) | Prédit la souscription d'un dépôt à terme, comparaison de modèles avec PyCaret | Python, PyCaret |
-| [Auto Sokoban](https://github.com/axel-achart/auto-sokoban) | Résolution automatique de Sokoban (BFS, DFS, A*) | Python |
-| [Bac France Dashboard](https://github.com/axel-achart/Projet_R_2_NAME) | Résultats du bac 2021–2024 par filière et académie | R, Shiny, ggplot2 |
-| [Iris en R](https://github.com/axel-achart/Project_R1_Name) | Analyse statistique du jeu de données Iris | R |
-| [Pals Analysis](https://github.com/axel-achart/pals-analysis) | Analyse et visualisation des données de Palworld | Python |
-| [Lingua Franca](https://github.com/axel-achart/lingua-franca) | Outil de traduction de texte via le service de Google | Python, API |
-| [Dr Death](https://github.com/axel-achart/dr-death) | Visualisation de données autour de l'affaire Harold Shipman | Data viz |
-| [Netflix Insights](https://github.com/axel-achart/netflix-insights) | Analyse exploratoire du catalogue Netflix | Python, Pandas |
-| [Sorting Visualizer](https://github.com/kylliann-larcher/sorting-algorithms) | Six algorithmes de tri animés pas à pas | Python, Pygame |
-| [Sudoku Solver](https://github.com/kylliann-larcher/Sudoku-solver) | Force brute et backtracking comparés, en POO | Python, Pygame |
-| [Budget Buddy](https://github.com/kylliann-larcher/Budget_buddy) | Gestion de comptes avec interface graphique, architecture MVC | Python, MySQL, Tkinter |
-| [Typing Game](https://github.com/axel-achart/typing-game) | Jeu de frappe : vitesse, précision, meilleurs scores | Python, Pygame |
+| Projet | Ce qu'il fait | Stack | Cadre |
+|---|---|---|---|
+| [Apartment Hunter](https://github.com/axel-achart/apartment-hunter) | Estime le prix d'une maison à Seattle sur 21 613 ventes ; gradient boosting à ~13 % d'erreur, application Flask | Python, scikit-learn, Flask | En équipe |
+| [Une vie de fourmi](https://github.com/axel-achart/uneviedefourmi) | Algorithmes de graphes pour organiser les déplacements de fourmis | Graphes | En équipe |
+| [Le marchand ambulant](https://github.com/axel-achart/travelling-merchant) | Voyageur de commerce sur 20 villes : Christofides contre algorithme génétique | Python, optimisation | En équipe |
+| [Eye of Emergency](https://github.com/axel-achart/eye-of-emergency) | NLP : distingue les tweets de vraie catastrophe des emplois figurés, 82 % bien classés | Python, NLP | En équipe |
+| [Customer Personality Analysis](https://github.com/axel-achart/customer-personality-analysis) | Segmentation de 2 208 clients en 4 profils, K-Means codé à la main | Python, scikit-learn | En équipe |
+| [Risque cardio-vasculaire](https://github.com/axel-achart/cardio-vasc-risks) | Régression logistique sur 70 000 patients, codée à la main puis avec scikit-learn | Python, NumPy | En équipe |
+| [New Car](https://github.com/axel-achart/new-car) | Modèle prédictif du prix d'une future voiture fictive | Machine learning | En équipe |
+| [Dazzle Dash](https://github.com/axel-achart/dazzle-dash) | Data storytelling dans un tableau de bord interactif | Python, Dash, Plotly | En équipe |
+| [Le miel et les abeilles](https://github.com/kylliann-larcher/miel-abeilles) | Algorithme génétique : une colonie d'abeilles optimise son trajet entre des fleurs | Python | Seul |
+| [Amazing Mazes](https://github.com/kylliann-larcher/amazing-mazes) | Génère (DFS, Kruskal) et résout (DFS, A*) des labyrinthes, benchmark des algorithmes | Python, pytest | Seul |
+| [Zeno Paradoxes](https://github.com/axel-achart/zeno-paradoxes) | Simulation des paradoxes de Zénon : séries convergentes et limites | Python | En équipe |
+| [Bank Marketing](https://github.com/axel-achart/bank-marketing) | Prédit la souscription d'un dépôt à terme, comparaison de modèles avec PyCaret | Python, PyCaret | En équipe |
+| [Auto Sokoban](https://github.com/axel-achart/auto-sokoban) | Résolution automatique de Sokoban (BFS, DFS, A*) | Python | En équipe |
+| [Bac France Dashboard](https://github.com/axel-achart/Projet_R_2_NAME) | Résultats du bac 2021–2024 par filière et académie | R, Shiny, ggplot2 | En équipe |
+| [Iris en R](https://github.com/axel-achart/Project_R1_Name) | Analyse statistique du jeu de données Iris | R | En équipe |
+| [Pals Analysis](https://github.com/axel-achart/pals-analysis) | Analyse et visualisation des données de Palworld | Python | En équipe |
+| [Lingua Franca](https://github.com/axel-achart/lingua-franca) | Outil de traduction de texte via le service de Google | Python, API | En équipe |
+| [Dr Death](https://github.com/axel-achart/dr-death) | Visualisation de données autour de l'affaire Harold Shipman | Data viz | En équipe |
+| [Netflix Insights](https://github.com/axel-achart/netflix-insights) | Analyse exploratoire du catalogue Netflix | Python, Pandas | En équipe |
+| [Sorting Visualizer](https://github.com/kylliann-larcher/sorting-algorithms) | Six algorithmes de tri animés pas à pas | Python, Pygame | En équipe |
+| [Sudoku Solver](https://github.com/kylliann-larcher/Sudoku-solver) | Force brute et backtracking comparés, en POO | Python, Pygame | Seul |
+| [Budget Buddy](https://github.com/kylliann-larcher/Budget_buddy) | Gestion de comptes avec interface graphique, architecture MVC | Python, MySQL, Tkinter | Seul |
+| [Typing Game](https://github.com/axel-achart/typing-game) | Jeu de frappe : vitesse, précision, meilleurs scores | Python, Pygame | En équipe |
 
 ## Compétences
 
