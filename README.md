@@ -52,7 +52,7 @@ Un atelier logiciel autonome : on lui donne une spécification en langage nature
 
 ## Labo : projets d'école
 
-Projets réalisés à La Plateforme_, seul ou en équipe, du plus récent au plus ancien. Les projets d'équipe sont des forks des dépôts communs.
+Projets réalisés à La Plateforme_, seul ou en équipe, du plus récent au plus ancien. La plupart des projets d'équipe sont des forks des dépôts communs.
 
 | Projet | Ce qu'il fait | Stack | Cadre |
 |---|---|---|---|
