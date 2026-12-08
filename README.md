@@ -2,7 +2,7 @@
 
 # Kylliann Larcher
 
-**Data & IA · Marseille**
+**Étudiant Data & IA à Marseille**
 
 *Ce qui prend une heure, je le ramène à un clic.*
 
