@@ -1,106 +1,122 @@
+<div align="center">
+
 # Kylliann Larcher
 
-🇫🇷 [Français](#français) · 🇬🇧 [English](#english)
+**Data & IA · Marseille**
 
-## Français
+*Ce qui prend une heure, je le ramène à un clic.*
 
-**Data & IA · Marseille.** Ce qui prend une heure, je le ramène à un clic.
+[![Portfolio](https://img.shields.io/badge/Portfolio-2f5bff?style=flat-square)](https://kylliann-larcher.students-laplateforme.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2f5bff?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kylliann-larcher/)
+[![Email](https://img.shields.io/badge/Email-2f5bff?style=flat-square&logo=gmail&logoColor=white)](mailto:kyllianno.larcher@gmail.com)
+[![CV](https://img.shields.io/badge/CV-PDF-2f5bff?style=flat-square)](https://kylliann-larcher.students-laplateforme.io/cv/CV_Kylliann_Larcher_Data_IA.pdf)
 
-Étudiant en Bachelor Data & IA à [La Plateforme_](https://laplateforme.io), alternant analyste des données d'essai chez TechnicAtome (2025 → 2027). Je construis des projets IA de bout en bout : faire travailler des agents ensemble, automatiser une production, livrer une application testée jusqu'en production.
+<sub>🇬🇧 English version at the bottom of the page</sub>
 
-[Portfolio](https://kylliann-larcher.students-laplateforme.io/) · [LinkedIn](https://www.linkedin.com/in/kylliann-larcher/) · [CV (PDF)](https://kylliann-larcher.students-laplateforme.io/cv/CV_Kylliann_Larcher_Data_IA.pdf) · kyllianno.larcher@gmail.com
+</div>
 
-### Projets à la une
+---
 
-#### Brain, un second cerveau pour deux IA · IA, multi-agents · code privé
+### À propos
 
-Une mémoire commune où deux agents IA, Claude Code et Codex, travaillent ensemble sur tous mes projets, avec une carte en direct pour voir tout ce qu'ils font.
+Étudiant en Bachelor Data & IA à [La Plateforme_](https://laplateforme.io) (Marseille) et alternant analyste des données d'essai chez TechnicAtome jusqu'en 2027.
 
-- **Deux IA, deux rôles** : Claude planifie, tranche et relit ; Codex prend en charge le gros volume de code. Un plan de tâches partagé, un journal unique et des passations quand un travail s'interrompt.
-- **Mémoire et compétences partagées** en Markdown : une fiche par projet, des procédures réutilisables (skills) et des outils externes branchés en ligne de commande.
-- **Tout est visible** : une carte en direct, alimentée par des hooks, montre en temps réel les fichiers lus et écrits, les skills et les tâches de chaque agent, avec chronologie, bilan par demande et alertes de conflit ou d'action sensible.
+Dès qu'une tâche se répète, je cherche comment la faire disparaître : un pipeline qui monte des vidéos tout seul, une équipe d'agents IA qui code un projet à partir d'une simple spécification, deux IA qui se passent le travail autour d'une mémoire commune.
 
-`Node.js` `D3.js` `Python` `PowerShell` `Claude Code` `Codex`
+Je ne me fie pas à un résultat que je ne peux pas vérifier : chaque projet a ses chiffres, ses tests ou une validation humaine avant de sortir.
 
-#### [Production vidéo automatisée](https://github.com/kylliann-larcher/archives-sombres) · IA, automatisation · open source
+### Projets en vedette
 
-Des chaînes de production qui transforment un script validé en vidéo courte prête à publier sur TikTok, Instagram et YouTube Shorts.
+| Projet | Ce qu'il fait | Stack |
+|---|---|---|
+| **Brain** · *code privé* | Deux IA, Claude Code et Codex, travaillent ensemble sur tous mes projets autour d'une mémoire commune. Une carte en direct montre chaque fichier lu ou écrit et chaque tâche | Node.js, D3.js, Python |
+| [**Production vidéo automatisée**](https://github.com/kylliann-larcher/archives-sombres) | Un script validé devient une vidéo verticale prête à publier : images animées, voix, sous-titres mot à mot. Plus de 20 vidéos produites | Python, FFmpeg, HyperFrames |
+| [**CarOutremer**](https://caroutremer.com) · *en ligne* | Location de voitures entre particuliers pour les 11 territoires d'Outre-mer. Testé à trois niveaux, jusqu'aux parcours de bout en bout | React, TypeScript, Firebase |
+| **Atelier-IA** · *code privé* | Six agents IA reliés par un bus pub/sub transforment une spécification en projet conçu, codé, testé et documenté | Python, FastAPI, LiteLLM |
+| [**Building Perceptron**](https://github.com/kylliann-larcher/building-perceptron) | Perceptron codé à la main pour détecter le cancer du sein : 98,3 % de bonnes prédictions, un seul cancer manqué sur 43 | Python, NumPy |
+| [**Une vie de fourmi**](https://github.com/kylliann-larcher/uneviedefourmi) | Jusqu'à 100 fourmis à faire passer en un minimum d'étapes : flot maximum codé à la main, 15 étapes au lieu de 98 | Python, graphes |
 
-- **Archives Sombres** : pipeline Python qui monte images animées, voix et sous-titres mot à mot en MP4 vertical 1080×1920. Plus de 20 vidéos produites et programmées.
-- **Studio animé** : vidéos en HTML rendues avec HyperFrames, en français et en anglais, avec voix off, musique et export par plateforme.
-- **Validation humaine** obligatoire avant chaque voix et chaque publication.
+<details>
+<summary><b>Tous mes projets d'école</b> (La Plateforme_, du plus récent au plus ancien)</summary>
 
-`Python` `FFmpeg` `NumPy` `Pillow` `Node.js` `HyperFrames` `Claude Code`
+<br>
 
-#### [CarOutremer](https://caroutremer.com) · web, full-stack · en ligne (code privé)
+| Projet | Ce qu'il fait | Cadre |
+|---|---|---|
+| [Apartment Hunter](https://github.com/kylliann-larcher/apartment-hunter) | Prix des maisons de Seattle sur 21 613 ventes, ~13 % d'erreur, application Flask | En équipe |
+| [Le marchand ambulant](https://github.com/kylliann-larcher/travelling-merchant) | Voyageur de commerce : Christofides (+9 %) contre algorithme génétique (optimum) | En équipe |
+| [Eye of Emergency](https://github.com/kylliann-larcher/eye-of-emergency) | NLP sur 7 613 tweets de catastrophe, 82 % bien classés | En équipe |
+| [Customer Personality Analysis](https://github.com/kylliann-larcher/customer-personality-analysis) | 2 208 clients segmentés en 4 profils, K-Means codé à la main | En équipe |
+| [Risque cardio-vasculaire](https://github.com/kylliann-larcher/cardio-vasc-risks) | Régression logistique sur 70 000 patients, codée à la main | En équipe |
+| [New Car](https://github.com/kylliann-larcher/new-car) | Régressions sur 301 voitures d'occasion, régression codée avec NumPy | En équipe |
+| [Dazzle Dash](https://github.com/kylliann-larcher/dazzle-dash) | Data storytelling dans une application Dash de plusieurs pages | En équipe |
+| [Le miel et les abeilles](https://github.com/kylliann-larcher/miel-abeilles) | Algorithme génétique : tournoi, croisement OX, mutation, élitisme | Seul |
+| [Amazing Mazes](https://github.com/kylliann-larcher/amazing-mazes) | Labyrinthes générés et résolus, algorithmes comparés par benchmark | Seul |
+| [Zeno Paradoxes](https://github.com/kylliann-larcher/zeno-paradoxes) | Trois simulations Pygame des paradoxes de Zénon | En équipe |
+| [Tours de Hanoï](https://github.com/kylliann-larcher/hanoi-tower) | Résolution animée pour n tiges (Frame-Stewart) | Projet d'école |
+| [Bank Marketing](https://github.com/kylliann-larcher/bank-marketing) | Prédiction de souscription bancaire, modèles comparés avec PyCaret | En équipe |
+| [Auto Sokoban](https://github.com/kylliann-larcher/auto-sokoban) | Sokoban résolu par recherche d'états (BFS, DFS, A*) | En équipe |
+| [Bac France Dashboard](https://github.com/kylliann-larcher/bac-france-dashboard) | Résultats du bac 2021–2024 en R Shiny | En équipe |
+| [Iris en R](https://github.com/kylliann-larcher/iris-r) | Analyse statistique des trois espèces d'iris | En équipe |
+| [Pals Analysis](https://github.com/kylliann-larcher/pals-analysis) | 6 tables nettoyées et 18 questions d'analyse sur Palworld | En équipe |
+| [Lingua Franca](https://github.com/kylliann-larcher/lingua-franca) | Application web de traduction avec lecture à voix haute | En équipe |
+| [Dr Death](https://github.com/kylliann-larcher/dr-death) | Enquête Power BI sur l'affaire Harold Shipman | En équipe |
+| [Netflix Insights](https://github.com/kylliann-larcher/netflix-insights) | Exploration des 8 800 titres du catalogue Netflix | En équipe |
+| [Sorting Visualizer](https://github.com/kylliann-larcher/sorting-algorithms) | Six algorithmes de tri animés pas à pas | En équipe |
+| [Sudoku Solver](https://github.com/kylliann-larcher/Sudoku-solver) | Force brute et backtracking comparés, en POO | Seul |
+| [Budget Buddy](https://github.com/kylliann-larcher/Budget_buddy) | Gestion de comptes, MySQL, architecture MVC | Seul |
+| [Typing Game](https://github.com/kylliann-larcher/typing-game) | Jeu de frappe : vitesse, précision, meilleurs scores | En équipe |
 
-Plateforme de location de voitures entre particuliers pour les 11 territoires d'Outre-mer : les propriétaires publient, les locataires cherchent sur la carte, réservent par dates et laissent un avis.
-
-- **Réservation transactionnelle**, messagerie temps réel, notifications, favoris synchronisés, modération admin.
-- **Testé à trois niveaux** : tests unitaires, règles de sécurité Firestore sur émulateurs, parcours de bout en bout Playwright.
-- **Déployé** sur Firebase Hosting et Cloud Functions, mesure d'audience sans cookie.
-
-`React 18` `TypeScript` `Vite` `Tailwind` `Firebase` `Leaflet` `Playwright`
-
-#### Atelier-IA · IA, multi-agents · code privé
-
-Un atelier logiciel autonome : on lui donne une spécification en langage naturel, et une équipe d'agents IA spécialisés conçoit, code, teste et documente le projet.
-
-- **Six agents** (chef de projet, analyste, architecte, développeur, reviewer, RAG) qui ne se parlent que par un bus de messages pub/sub.
-- **API FastAPI** avec streaming WebSocket des réponses, mémoire et recherche documentaire vectorielle.
-- **Indépendant du fournisseur** de LLM grâce à LiteLLM.
-
-`Python` `FastAPI` `asyncio` `Redis` `LiteLLM` `RAG`
-
-### Labo : projets d'école
-
-Projets réalisés à La Plateforme_, du plus récent au plus ancien. Les projets d'équipe sont des forks des dépôts communs.
-
-| Projet | Ce qu'il fait | Stack | Cadre |
-|---|---|---|---|
-| [Building Perceptron](https://github.com/kylliann-larcher/building-perceptron) | Perceptron codé à la main, appliqué à la détection du cancer du sein : 98,3 % de bonnes prédictions et un seul cancer manqué sur 43, avec sélection Boruta, PCA et validation croisée | Python, NumPy, scikit-learn | En équipe |
-| [Apartment Hunter](https://github.com/kylliann-larcher/apartment-hunter) | Estime le prix d'une maison de Seattle sur 21 613 ventes réelles. Le meilleur modèle, un gradient boosting, se trompe d'environ 13 % ; une application Flask donne l'estimation en un clic | Python, scikit-learn, Flask | En équipe |
-| [Une vie de fourmi](https://github.com/kylliann-larcher/uneviedefourmi) | Faire passer jusqu'à 100 fourmis dans une fourmilière en un minimum d'étapes : flot maximum (Edmonds-Karp codé à la main) dans un réseau dilaté dans le temps. Sur la plus grande, 15 étapes au lieu de 98 pour la méthode gloutonne | Python, graphes | En équipe |
-| [Le marchand ambulant](https://github.com/kylliann-larcher/travelling-merchant) | Voyageur de commerce sur 20 villes françaises. Christofides trouve 3 446 km, à 9 % de l'optimum ; l'algorithme génétique atteint l'optimum, 3 157 km | Python, optimisation | En équipe |
-| [Eye of Emergency](https://github.com/kylliann-larcher/eye-of-emergency) | NLP : distingue les tweets qui signalent une vraie catastrophe de ceux qui emploient les mêmes mots au sens figuré. 82 % bien classés sur 7 613 tweets | Python, NLP | En équipe |
-| [Customer Personality Analysis](https://github.com/kylliann-larcher/customer-personality-analysis) | Segmentation de 2 208 clients en 4 profils marketing : trois algorithmes comparés, K-Means codé à la main | Python, scikit-learn | En équipe |
-| [Risque cardio-vasculaire](https://github.com/kylliann-larcher/cardio-vasc-risks) | Régression logistique sur 70 000 patients, codée à la main puis avec scikit-learn | Python, NumPy | En équipe |
-| [Dazzle Dash](https://github.com/kylliann-larcher/dazzle-dash) | Application Dash de plusieurs pages pour un directeur marketing : espérance de vie (OMS), échanges alimentaires et retards de vols racontés en tableaux de bord | Python, Dash, Plotly | En équipe |
-| [Amazing Mazes](https://github.com/kylliann-larcher/amazing-mazes) | Génère (DFS, Kruskal) et résout (DFS, A*) des labyrinthes, puis compare les algorithmes : temps, mémoire, optimalité, limites de la récursion | Python, pytest | Seul |
-| [Dr Death](https://github.com/kylliann-larcher/dr-death) | Enquête Power BI sur l'affaire Harold Shipman : 215 victimes analysées. Ses heures de décès déclarées se concentrent en milieu d'après-midi, bien plus que chez les autres médecins | Power BI | En équipe |
-| [Auto Sokoban](https://github.com/kylliann-larcher/auto-sokoban) | Résout seul les niveaux de Sokoban en explorant l'espace des états (BFS, DFS, A*), solution affichée coup par coup | Python | En équipe |
-| [Budget Buddy](https://github.com/kylliann-larcher/Budget_buddy) | Gestion de comptes avec interface graphique : dépôts, retraits, virements, authentification, graphique du solde. MySQL, architecture MVC | Python, MySQL, Tkinter | Seul |
-
-**Autres projets d'école** : [New Car](https://github.com/kylliann-larcher/new-car) (régressions sur 301 voitures, régression linéaire codée avec NumPy) · [Pals Analysis](https://github.com/kylliann-larcher/pals-analysis) (nettoyage de 6 tables, 18 questions d'analyse) · [Le miel et les abeilles](https://github.com/kylliann-larcher/miel-abeilles) (algorithme génétique : tournoi, croisement OX, mutation, élitisme) · [Zeno Paradoxes](https://github.com/kylliann-larcher/zeno-paradoxes) (3 simulations Pygame) · [Bank Marketing](https://github.com/kylliann-larcher/bank-marketing) (classification avec PyCaret) · [Bac France Dashboard](https://github.com/kylliann-larcher/bac-france-dashboard) (R, Shiny) · [Iris en R](https://github.com/kylliann-larcher/iris-r) · [Lingua Franca](https://github.com/kylliann-larcher/lingua-franca) (traduction, Flask) · [Netflix Insights](https://github.com/kylliann-larcher/netflix-insights) · [Sorting Visualizer](https://github.com/kylliann-larcher/sorting-algorithms) · [Sudoku Solver](https://github.com/kylliann-larcher/Sudoku-solver) · [Tours de Hanoï](https://github.com/kylliann-larcher/hanoi-tower) · [Typing Game](https://github.com/kylliann-larcher/typing-game)
+</details>
 
 ### Compétences
 
-- **Data & ML** : Python, Pandas, NumPy, SciPy, scikit-learn, PyTorch, Jupyter, R
-- **IA appliquée** : évaluation de modèles, RAG, juge LLM, systèmes multi-agents, FastAPI, LiteLLM
-- **Visualisation** : Matplotlib, Plotly, Dash, Power BI, traitement du signal
-- **Web** : TypeScript, React, Vite, Tailwind CSS, Firebase, Node.js
-- **Qualité & outillage** : pytest, Vitest, Playwright, GitHub Actions, Git, SQL / MySQL, Linux, Docker (bases)
+**Data & ML** · Python, Pandas, NumPy, scikit-learn, PyTorch, R, Jupyter<br>
+**IA appliquée** · évaluation de modèles, RAG, systèmes multi-agents, FastAPI, LiteLLM<br>
+**Visualisation** · Matplotlib, Plotly, Dash, Power BI<br>
+**Web & qualité** · TypeScript, React, Firebase, pytest, Playwright, GitHub Actions, SQL
 
 ### Parcours
 
-- **2025 → 2027** · Alternant analyste & traitement des données d'essai, TechnicAtome
-- **2024 → 2027** · Bachelor IT, spécialité Data & IA, La Plateforme_ (Marseille)
+**2025 → 2027** · Alternant analyste & traitement des données d'essai, TechnicAtome<br>
+**2024 → 2027** · Bachelor IT, spécialité Data & IA, La Plateforme_
 
-## English
+---
 
-**Data & AI · Marseille, France.** What takes an hour, I bring down to one click.
+<details>
+<summary><b>🇬🇧 English version</b></summary>
 
-Bachelor's student in Data & AI at [La Plateforme_](https://laplateforme.io), work-study data analyst at TechnicAtome (2025 → 2027). I build AI projects end to end: getting agents to work together, automating production, shipping tested applications.
+<br>
 
-**Featured projects**
+### About
 
-- **Brain** (private): a shared memory where two AI agents, Claude Code and Codex, work together across all my projects, with a live map of everything they do.
-- **[Automated video production](https://github.com/kylliann-larcher/archives-sombres)** (open source): an approved script becomes a ready-to-post vertical video (animated images, voice, word-by-word subtitles). 20+ videos produced.
-- **[CarOutremer](https://caroutremer.com)** (live, private code): peer-to-peer car rental for France's 11 overseas territories, with React, TypeScript and Firebase, tested at three levels (unit, Firestore rules, Playwright end-to-end).
-- **Atelier-IA** (private): six specialised AI agents, talking only through a pub/sub bus, turn a natural-language spec into a designed, coded, tested and documented project.
+Bachelor's student in Data & AI at [La Plateforme_](https://laplateforme.io) (Marseille, France) and work-study test data analyst at TechnicAtome until 2027.
 
-**School projects**: perceptron from scratch for breast cancer detection (98.3% accuracy, 1 missed cancer out of 43), flow-based ant routing (15 steps instead of 98), house price estimation, travelling salesman (Christofides vs genetic algorithm), NLP on disaster tweets, customer segmentation, and more in the table above.
+Whenever a task repeats, I look for a way to make it disappear: a pipeline that edits videos on its own, a team of AI agents that builds a project from a plain specification, two AIs handing work to each other around a shared memory.
 
-**Skills**: Python, Pandas, scikit-learn, PyTorch, R · AI evaluation, RAG, multi-agent systems, FastAPI, LiteLLM · TypeScript, React, Firebase · pytest, Playwright, GitHub Actions, SQL.
+I don't trust a result I can't check: every project comes with its numbers, its tests or a human approval before it ships.
 
-[Portfolio](https://kylliann-larcher.students-laplateforme.io/) · [LinkedIn](https://www.linkedin.com/in/kylliann-larcher/) · kyllianno.larcher@gmail.com
+### Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| **Brain** · *private* | Two AIs, Claude Code and Codex, work together on all my projects around a shared memory. A live map shows every file read or written and every task | Node.js, D3.js, Python |
+| [**Automated video production**](https://github.com/kylliann-larcher/archives-sombres) | An approved script becomes a ready-to-post vertical video: animated images, voice, word-by-word subtitles. 20+ videos produced | Python, FFmpeg, HyperFrames |
+| [**CarOutremer**](https://caroutremer.com) · *live* | Peer-to-peer car rental for France's 11 overseas territories. Tested at three levels, up to end-to-end flows | React, TypeScript, Firebase |
+| **Atelier-IA** · *private* | Six AI agents linked by a pub/sub bus turn a specification into a designed, coded, tested and documented project | Python, FastAPI, LiteLLM |
+| [**Building Perceptron**](https://github.com/kylliann-larcher/building-perceptron) | Hand-written perceptron for breast cancer detection: 98.3% accuracy, one missed cancer out of 43 | Python, NumPy |
+| [**Ant colony routing**](https://github.com/kylliann-larcher/uneviedefourmi) | Moving up to 100 ants in as few steps as possible: hand-written max flow, 15 steps instead of 98 | Python, graphs |
+
+### Skills
+
+**Data & ML** · Python, Pandas, NumPy, scikit-learn, PyTorch, R, Jupyter<br>
+**Applied AI** · model evaluation, RAG, multi-agent systems, FastAPI, LiteLLM<br>
+**Visualisation** · Matplotlib, Plotly, Dash, Power BI<br>
+**Web & quality** · TypeScript, React, Firebase, pytest, Playwright, GitHub Actions, SQL
+
+### Background
+
+**2025 → 2027** · Work-study test data analyst, TechnicAtome<br>
+**2024 → 2027** · Bachelor's degree in IT, Data & AI track, La Plateforme_
+
+</details>
