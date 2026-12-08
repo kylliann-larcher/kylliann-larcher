@@ -6,10 +6,7 @@
 
 *Ce qui prend une heure, je le ramène à un clic.*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-2f5bff?style=flat-square)](https://kylliann-larcher.students-laplateforme.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-2f5bff?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kylliann-larcher/)
-[![Email](https://img.shields.io/badge/Email-2f5bff?style=flat-square&logo=gmail&logoColor=white)](mailto:kyllianno.larcher@gmail.com)
-[![CV](https://img.shields.io/badge/CV-PDF-2f5bff?style=flat-square)](https://kylliann-larcher.students-laplateforme.io/cv/CV_Kylliann_Larcher_Data_IA.pdf)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2f5bff?style=flat-square)](https://kylliann-larcher.students-laplateforme.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-2f5bff?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kylliann-larcher/) [![Email](https://img.shields.io/badge/Email-2f5bff?style=flat-square&logo=gmail&logoColor=white)](mailto:kyllianno.larcher@gmail.com) [![CV](https://img.shields.io/badge/CV-PDF-2f5bff?style=flat-square)](https://kylliann-larcher.students-laplateforme.io/cv/CV_Kylliann_Larcher_Data_IA.pdf)
 
 <sub>🇬🇧 English version at the bottom of the page</sub>
 
